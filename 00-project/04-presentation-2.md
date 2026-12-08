@@ -16,14 +16,14 @@ Projektazonosító: 2026-LA-05
 
 ## A specifikáció összefoglalása
 
-- Angol szavak és kifejezések személyre szabott gyakorlása
+- Idegen nyelvű szavak és kifejezések személyre szabott gyakorlása
 - Tanulási előzmények és eredmények tárolása
 - Egyéni haladás követése
 - Gyakorlási sorrend meghatározása adatbázis-oldalon
 
 | Probléma | Célfelhasználók | Hatókör |
 |---|---|---|
-| következőként gyakorlandó elemek kiválasztása | Tanuló (idegen nelvűngol szavak és kifejezések gyakorlása) | Tananyag, nehézségi szintek, két kiválasztási stratégia |
+| következőként gyakorlandó elemek kiválasztása | Tanuló (idegen nyelvű szavak és kifejezések gyakorlása) | Tananyag, nehézségi szintek, két kiválasztási stratégia |
 
 ---
 
@@ -46,7 +46,7 @@ Projektazonosító: 2026-LA-05
 |---|---|---|
 | **Előnyök** | T-SQL, jó Microsoft-integráció, fejlett optimalizálási eszközök | PL/SQL, PACKAGE-ek, fejlett adatbázis-funkciók |
 | **Hátrányok** | Egyes speciális funkciók kiadástól függhetnek | Összetettebb lehet a környezet és a PL/SQL |
-| **Döntés** | minden projektkövetelményt lefed | Szintén alkalmas, de nincs szükség a speciális többleteire |
+| **Döntés** | Minden projektkövetelményt lefed | Szintén alkalmas, de nincs szükség a speciális többleteire |
 
 ---
 
