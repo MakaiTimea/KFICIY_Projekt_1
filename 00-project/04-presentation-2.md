@@ -87,9 +87,9 @@ Projektazonosító: 2026-LA-05
 
 | Kockázat | Tervezett megoldás |
 |---|---|
-| A prioritási módszerek megfelelő működése | Két stratégia tesztelése és összehasonlítása. |
-| Teljesítmény nagy adatmennyiségnél | Mérések, végrehajtási tervek és indexelés. |
-| Backend–adatbázis kapcsolat | Paraméterezett eljáráshívások és hibakezelés. |
+| A prioritási módszerek megfelelő működése | Két stratégia tesztelése és összehasonlítása |
+| Teljesítmény nagy adatmennyiségnél | Mérések, végrehajtási tervek és indexelés |
+| Backend–adatbázis kapcsolat | Hibakezelés |
 
 ---
 
