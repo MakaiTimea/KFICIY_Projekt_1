@@ -83,7 +83,7 @@ Projektazonosító: 2026-LA-05
 
 ---
 
-## Nyitott kockázatok és következő lépések
+## Nyitott kockázatok
 
 | Kockázat | Tervezett megoldás |
 |---|---|
@@ -93,7 +93,7 @@ Projektazonosító: 2026-LA-05
 
 ---
 
-## Nyitott kockázatok és következő lépések
+## Következő lépések
 
 - Technológiai környezet véglegesítése
 - Adatbázis struktúra felépítése
