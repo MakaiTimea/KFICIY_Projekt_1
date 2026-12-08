@@ -68,8 +68,6 @@ Projektazonosító: 2026-LA-05
 | **Hátrányok** | Nagyobb felületnél nehezebb rendszerezni | Több tanulás és kezdeti beállítás |
 | **Döntés** | elegendő a tervezett felülethez | Szükségtelen többlet |
 
-**Alapelv:** az üzleti logika és a prioritásszámítás az adatbázisban valósul meg; a backend a kéréseket kezeli és továbbítja
-
 ---
 
 ## A 2. félév megvalósítási terve
@@ -78,6 +76,8 @@ Projektazonosító: 2026-LA-05
 2. Tárolt eljárások és kiválasztási stratégiák elkészítése
 3. Backend és frontend megvalósítása
 4. Tesztelés és teljesítményoptimalizálás
+
+
 
 **Fő cél:** egy működő rendszer kialakítása
 
@@ -90,6 +90,10 @@ Projektazonosító: 2026-LA-05
 | A prioritási módszerek megfelelő működése | Két stratégia tesztelése és összehasonlítása. |
 | Teljesítmény nagy adatmennyiségnél | Mérések, végrehajtási tervek és indexelés. |
 | Backend–adatbázis kapcsolat | Paraméterezett eljáráshívások és hibakezelés. |
+
+---
+
+## Nyitott kockázatok és következő lépések
 
 - Technológiai környezet véglegesítése
 - Adatbázis struktúra felépítése
